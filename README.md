@@ -2,7 +2,16 @@
 
 > *14 years turning "it works on my machine" into shipped, reliable software.*
 
-I design and build automation frameworks from scratch — not just write tests. My stack spans Java, TypeScript, and C#, and I care equally about architecture decisions, CI pipelines, and the feedback loop developers actually use.
+I design and build automation frameworks from scratch — not just write tests. My stack spans Java, TypeScript, C#, and Python, and I care equally about architecture decisions, CI pipelines, and the feedback loop developers actually use.
+
+Lately I focus on **agentic QA**: systems where Claude Code agents plan, generate, and diagnose tests, then take concrete actions in Jira — turning test evidence into auditable engineering decisions.
+
+---
+
+## Featured
+
+### [agentic-qa-workflow](https://github.com/mtsncls/agentic-qa-workflow)
+Real integration between **Claude Code**, **Playwright** and **Jira**. Agents plan coverage from acceptance criteria, optionally generate missing specs, run the E2E suite, diagnose failures from screenshots/traces, and a decision engine opens Jira bugs or closing comments automatically — every run leaves an auditable manifest.
 
 ---
 
@@ -10,8 +19,9 @@ I design and build automation frameworks from scratch — not just write tests. 
 
 | Framework | Stack | What it demonstrates |
 |---|---|---|
+| [agentic-qa-workflow](https://github.com/mtsncls/agentic-qa-workflow) | TypeScript · Playwright · Claude Code SDK · Jira REST | Agentic testing loop with automated bug triage and Jira actions |
+| [cv-generator-agent](https://github.com/mtsncls/cv-generator-agent) | Python · Ollama · WeasyPrint | Privacy-first, locally-run agentic CV tailoring with recruiter memory |
 | [restfulbooker-automation](https://github.com/mtsncls/restfulbooker-automation) | Java · RestAssured · Selenium · TestNG · Allure | Hybrid API + UI framework, contract testing, JSON Schema validation, CircleCI + GitHub Actions |
-| [playwright-saucedemo](https://github.com/mtsncls/playwright-saucedemo) | TypeScript · Playwright · Allure | POM, parallel execution, network mocking, ESLint/Prettier, CI pipeline |
 | [rest-test-pro](https://github.com/mtsncls/rest-test-pro) | Java · RestAssured · TestNG | Client/Controller pattern, Builder via Lombok, multi-env config, custom logging filter |
 | [rest-sharp-pro](https://github.com/mtsncls/rest-sharp-pro) | C# | REST API automation in .NET ecosystem |
 
@@ -20,16 +30,19 @@ I design and build automation frameworks from scratch — not just write tests. 
 ## Tech stack
 
 **Languages**
-`Java 17` · `TypeScript` · `C#`
+`Java 17` · `TypeScript` · `C#` · `Python`
 
 **Test frameworks**
 `Playwright` · `Selenium WebDriver` · `RestAssured` · `TestNG` · `Jest`
 
+**Agentic & AI tooling**
+`Claude Code SDK` · `Ollama` · `Model Context Protocol (MCP)`
+
 **CI/CD & tooling**
-`GitHub Actions` · `CircleCI` · `Jenkins` · `Maven` · `Allure` · `Snyk`
+`GitHub Actions` · `CircleCI` · `Jenkins` · `Maven` · `Allure` · `Snyk` · `Docker`
 
 **Patterns & practices**
-Page Object Model · Client/Controller pattern · Strategy pattern · Contract testing · JSON Schema validation · Data-driven testing
+Page Object Model · Client/Controller pattern · Strategy pattern · Contract testing · JSON Schema validation · Data-driven testing · Agentic testing
 
 ---
 
