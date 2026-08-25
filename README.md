@@ -21,15 +21,13 @@ Real integration between **Claude Code**, **Playwright** and **Jira**. Agents pl
 |---|---|---|
 | [agentic-qa-workflow](https://github.com/mtsncls/agentic-qa-workflow) | TypeScript · Playwright · Claude Code SDK · Jira REST | Agentic testing loop with automated bug triage and Jira actions |
 | [restfulbooker-automation](https://github.com/mtsncls/restfulbooker-automation) | Java · RestAssured · Selenium · TestNG · Allure | Hybrid API + UI framework, contract testing, JSON Schema validation, CircleCI + GitHub Actions |
-| [rest-test-pro](https://github.com/mtsncls/rest-test-pro) | Java · RestAssured · TestNG | Client/Controller pattern, Builder via Lombok, multi-env config, custom logging filter |
-| [rest-sharp-pro](https://github.com/mtsncls/rest-sharp-pro) | C# | REST API automation in .NET ecosystem |
 
 ---
 
 ## Tech stack
 
 **Languages**
-`Java 17` · `TypeScript` · `C#`
+`Java 17` · `TypeScript`
 
 **Test frameworks**
 `Playwright` · `Selenium WebDriver` · `RestAssured` · `TestNG` · `Jest`
@@ -41,7 +39,7 @@ Real integration between **Claude Code**, **Playwright** and **Jira**. Agents pl
 `GitHub Actions` · `CircleCI` · `Jenkins` · `Maven` · `Allure` · `Snyk` · `Docker`
 
 **Patterns & practices**
-Page Object Model · Client/Controller pattern · Strategy pattern · Contract testing · JSON Schema validation · Data-driven testing · Agentic testing
+Page Object Model · Strategy pattern · Contract testing · JSON Schema validation · Data-driven testing · Agentic testing
 
 ---
 
