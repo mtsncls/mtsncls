@@ -20,7 +20,6 @@ Real integration between **Claude Code**, **Playwright** and **Jira**. Agents pl
 | Framework | Stack | What it demonstrates |
 |---|---|---|
 | [agentic-qa-workflow](https://github.com/mtsncls/agentic-qa-workflow) | TypeScript · Playwright · Claude Code SDK · Jira REST | Agentic testing loop with automated bug triage and Jira actions |
-| [cv-generator-agent](https://github.com/mtsncls/cv-generator-agent) | Python · Ollama · WeasyPrint | Privacy-first, locally-run agentic CV tailoring with recruiter memory |
 | [restfulbooker-automation](https://github.com/mtsncls/restfulbooker-automation) | Java · RestAssured · Selenium · TestNG · Allure | Hybrid API + UI framework, contract testing, JSON Schema validation, CircleCI + GitHub Actions |
 | [rest-test-pro](https://github.com/mtsncls/rest-test-pro) | Java · RestAssured · TestNG | Client/Controller pattern, Builder via Lombok, multi-env config, custom logging filter |
 | [rest-sharp-pro](https://github.com/mtsncls/rest-sharp-pro) | C# | REST API automation in .NET ecosystem |
@@ -30,13 +29,13 @@ Real integration between **Claude Code**, **Playwright** and **Jira**. Agents pl
 ## Tech stack
 
 **Languages**
-`Java 17` · `TypeScript` · `C#` · `Python`
+`Java 17` · `TypeScript` · `C#`
 
 **Test frameworks**
 `Playwright` · `Selenium WebDriver` · `RestAssured` · `TestNG` · `Jest`
 
 **Agentic & AI tooling**
-`Claude Code SDK` · `Ollama` · `Model Context Protocol (MCP)`
+`Claude Code SDK`
 
 **CI/CD & tooling**
 `GitHub Actions` · `CircleCI` · `Jenkins` · `Maven` · `Allure` · `Snyk` · `Docker`
